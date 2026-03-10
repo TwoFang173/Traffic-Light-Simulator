@@ -1,2 +1,4 @@
-# Traffic-Light-Simulator
-A traffic light simulator developed using C code and Raspberry Pi. Integrates understanding of GPIO and other pin manipulation to exemplify basic embedded systems development. 
+# CSC615-TrafficLight
+CSC 615 Assignment 1 – Traffic Light
+
+See the PDF file for the details on this assignment.
